@@ -1,0 +1,22 @@
+
+prediction_id,match_id,prediction_date,match_date,sport,league,home_team,away_team,prediction_type,predicted_outcome,odds,status,source,confidence,model_version,notes
+P001,M001,2026-11-01T10:00:00+09:00,2026-11-02T20:00:00+09:00,Football,Premier League,Arsenal,Chelsea,1X2,HOME_WIN,1.75,WON,Model_A,0.78,1.0,Sample data
+P002,M002,2026-11-01T11:00:00+09:00,2026-11-02T22:00:00+09:00,Football,Premier League,Liverpool,Everton,1X2,HOME_WIN,1.45,WON,Model_A,0.85,1.0,Sample data
+P003,M003,2026-11-02T10:00:00+09:00,2026-11-03T20:00:00+09:00,Football,La Liga,Barcelona,Sevilla,1X2,HOME_WIN,1.55,WON,Model_A,0.82,1.0,Sample data
+P004,M004,2026-11-02T11:00:00+09:00,2026-11-03T22:00:00+09:00,Football,Serie A,Inter,Milan,1X2,HOME_WIN,2.10,WON,Model_A,0.70,1.0,Sample data
+P005,M005,2026-11-03T10:00:00+09:00,2026-11-04T20:00:00+09:00,Football,Bundesliga,Bayern,Dortmund,1X2,HOME_WIN,1.65,WON,Model_A,0.80,1.0,Sample data
+P006,M006,2026-11-03T11:00:00+09:00,2026-11-04T22:00:00+09:00,Football,Ligue 1,PSG,Lyon,1X2,HOME_WIN,1.40,WON,Model_A,0.88,1.0,Sample data
+P007,M007,2026-11-04T10:00:00+09:00,2026-11-05T20:00:00+09:00,Basketball,NBA,Lakers,Celtics,MONEYLINE,HOME_WIN,1.90,WON,Model_A,0.65,1.0,Sample data
+P008,M008,2026-11-04T11:00:00+09:00,2026-11-05T22:00:00+09:00,Basketball,NBA,Warriors,Bulls,MONEYLINE,HOME_WIN,1.60,WON,Model_A,0.76,1.0,Sample data
+P009,M009,2026-11-05T10:00:00+09:00,2026-11-06T20:00:00+09:00,Football,Premier League,Manchester City,Newcastle,1X2,HOME_WIN,1.50,LOST,Model_A,0.84,1.0,Sample data
+P010,M010,2026-11-05T11:00:00+09:00,2026-11-06T22:00:00+09:00,Football,La Liga,Real Madrid,Atletico Madrid,1X2,HOME_WIN,1.80,LOST,Model_A,0.72,1.0,Sample data
+P011,M011,2026-11-06T10:00:00+09:00,2026-11-07T20:00:00+09:00,Football,Serie A,Juventus,Napoli,1X2,HOME_WIN,2.00,LOST,Model_A,0.68,1.0,Sample data
+P012,M012,2026-11-06T11:00:00+09:00,2026-11-07T22:00:00+09:00,Football,Bundesliga,Leverkusen,Leipzig,1X2,HOME_WIN,1.85,LOST,Model_A,0.74,1.0,Sample data
+P013,M013,2026-11-07T10:00:00+09:00,2026-11-08T20:00:00+09:00,Basketball,NBA,Heat,Knicks,MONEYLINE,HOME_WIN,1.95,LOST,Model_A,0.62,1.0,Sample data
+P014,M014,2026-11-07T11:00:00+09:00,2026-11-08T22:00:00+09:00,Basketball,NBA,Suns,Nuggets,MONEYLINE,HOME_WIN,1.70,LOST,Model_A,0.71,1.0,Sample data
+P015,M015,2026-11-08T10:00:00+09:00,2026-12-10T20:00:00+09:00,Football,Premier League,Tottenham,West Ham,1X2,HOME_WIN,1.90,PENDING,Model_A,0.67,1.0,Sample data
+P016,M016,2026-11-08T11:00:00+09:00,2026-12-11T22:00:00+09:00,Football,La Liga,Valencia,Villarreal,1X2,HOME_WIN,2.20,PENDING,Model_A,0.61,1.0,Sample data
+P017,M017,2026-11-09T10:00:00+09:00,2026-12-12T20:00:00+09:00,Basketball,NBA,Nets,Raptors,MONEYLINE,HOME_WIN,1.80,PENDING,Model_A,0.69,1.0,Sample data
+P018,M018,2026-11-09T11:00:00+09:00,2026-12-13T22:00:00+09:00,Football,Ligue 1,Monaco,Marseille,1X2,HOME_WIN,2.05,PENDING,Model_A,0.64,1.0,Sample data
+P019,M019,2026-11-10T10:00:00+09:00,2026-11-11T20:00:00+09:00,Football,Premier League,Brighton,Fulham,1X2,HOME_WIN,1.95,VOID,Model_A,0.66,1.0,Sample data
+P020,M020,2026-11-10T11:00:00+09:00,2026-11-11T22:00:00+09:00,Basketball,NBA,Clippers,Mavericks,MONEYLINE,HOME_WIN,1.75,VOID,Model_A,0.73,1.0,Sample data
